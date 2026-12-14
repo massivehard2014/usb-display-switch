@@ -1,0 +1,12 @@
+# 自动识别文本文件并规范化换行
+* text=auto
+
+# Windows 批处理必须用 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制文件不做转换
+*.exe binary
+*.ico binary
+*.png binary
+*.zip binary

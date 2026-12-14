@@ -1,0 +1,35 @@
+# ---- WorkBuddy 内部数据 / 元数据（非项目文件）----
+.workbuddy/
+*.miora
+
+# ---- Python 版构建产物 ----
+__pycache__/
+*.py[cod]
+usb-display-switch/build/
+usb-display-switch/dist/
+
+# ---- C 版编译中间产物 ----
+*.o
+*.obj
+/*.exe
+/usb-switch-c/*.exe
+/usb-display-switch/*.exe
+
+# ---- 运行时生成的文件（exe 首次启动会自带生成）----
+config.ini
+config.json
+sync.log
+
+# ---- 临时测试目录 ----
+_e2e*/
+_verify*/
+_t/
+
+# ---- 打包产物（源码在仓库里，二进制建议走 GitHub Releases）----
+*.zip
+
+# ---- 编辑器 / 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp

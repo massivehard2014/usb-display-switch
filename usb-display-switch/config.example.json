@@ -1,0 +1,13 @@
+{
+  "monitor_index": 0,
+  "my_input": "HDMI1",
+  "other_input": "DP2",
+  "watch_devices": [],
+  "auto_learn": true,
+  "ignore_devices": [],
+  "min_gone": 1,
+  "poll_interval": 0.4,
+  "absent_debounce": 1.2,
+  "cooldown": 8,
+  "log_file": "sync.log"
+}
